@@ -1,1 +1,1 @@
-Testing Jenkins automatic buildd
+Testing Jenkins automatic build
